@@ -30,7 +30,7 @@ jobs:
 
       - name: SKYBOUND ZIP entpacken
         run: |
-          unzip -q SKYBOUND-0.10.6.zip -d "$RUNNER_TEMP"
+          unzip -q SKYBOUND-0.10.7.zip -d "$RUNNER_TEMP"
           test -f "$RUNNER_TEMP/SKYBOUND/package.json"
 
       - name: Abhängigkeiten installieren
